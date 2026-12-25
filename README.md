@@ -2,7 +2,7 @@
 
 **Open it: https://inquitive.github.io/cim-playground/** (made for a desktop browser)
 
-Finding the bottleneck of a compute-in-memory accelerator normally takes a search over many ways to map the workload. Our evaluator derives lower bounds on latency and energy without that search. This page runs it in the browser: assemble an architecture, and see at once which part limits it.
+Finding the bottleneck of a compute-in-memory accelerator normally takes a search over many ways to map the workload. Our evaluator replaces that search with lower bounds on latency and energy, and runs in the browser. Assemble an architecture, and see at once which part limits it.
 
 ## What you can do
 
@@ -10,7 +10,7 @@ Finding the bottleneck of a compute-in-memory accelerator normally takes a searc
 - **Explore:** run a design-space search and apply the best design.
 - **Access bound:** see how much data the workload must move at each buffer capacity.
 
-You can also define your own macro. Its internal energy and its area are then not available, because they need CiMLoop prices.
+You can also define your own macro.
 
 ## How it works
 
