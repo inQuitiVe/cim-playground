@@ -1,0 +1,38 @@
+{
+  "workload": "phi_025_attention_bmm",
+  "workload_class": "attention_bmm",
+  "instance": {
+    "P": 1024,
+    "C": 64,
+    "M": 1024,
+    "G": 32
+  },
+  "resident_weight_bytes": 2097152,
+  "buffer_order": "PCMG",
+  "source_config_sha256": "2b4bfb38e2977a13afe84c4509a22774652f610c628f7c735e677982744f5770",
+  "precision_bits": {
+    "Weights": 8,
+    "Inputs": 8,
+    "Outputs": 4
+  },
+  "capacity_includes_weights": true,
+  "traffic_excludes_weights": true,
+  "coverage": "Exhaustive configured single-PE resident-weight family, projected to logical 8/8/4 before pruning",
+  "captured_rows": 264,
+  "distinct_triples": 11,
+  "source": {
+    "phi_025_attention_bmm/candidates.0.csv": "9a95df13f8f9b6dd6fb9667bbfd8979425ec13b9e1b03113f3978a98a97828e2"
+  },
+  "coordinates": [
+    "capacity_half_bytes",
+    "input_half_bytes",
+    "output_half_bytes"
+  ],
+  "frontier": [
+    [
+      4231168,
+      4194304,
+      33554432
+    ]
+  ]
+}

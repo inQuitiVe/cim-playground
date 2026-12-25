@@ -1,0 +1,31 @@
+{
+  "workload": "phi_decode_fc1",
+  "workload_class": "gemm",
+  "instance": {
+    "P": 1,
+    "C": 2048,
+    "M": 8192,
+    "G": 1
+  },
+  "resident_weight_bytes": 16777216,
+  "precision_bits": {
+    "Weights": 8,
+    "Inputs": 8,
+    "Outputs": 4
+  },
+  "capacity_includes_weights": true,
+  "traffic_excludes_weights": true,
+  "coverage": "Closed form for one output position",
+  "coordinates": [
+    "capacity_half_bytes",
+    "input_half_bytes",
+    "output_half_bytes"
+  ],
+  "frontier": [
+    [
+      33566720,
+      4096,
+      8192
+    ]
+  ]
+}

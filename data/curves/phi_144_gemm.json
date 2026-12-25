@@ -1,0 +1,38 @@
+{
+  "workload": "phi_144_gemm",
+  "workload_class": "gemm",
+  "instance": {
+    "P": 1024,
+    "C": 2048,
+    "M": 51200,
+    "G": 1
+  },
+  "resident_weight_bytes": 104857600,
+  "buffer_order": "PCMG",
+  "source_config_sha256": "5f234a1df674a04480ecf8e0d61bff4fa8810fbfb7457f14b9e36fed542d4469",
+  "precision_bits": {
+    "Weights": 8,
+    "Inputs": 8,
+    "Outputs": 4
+  },
+  "capacity_includes_weights": true,
+  "traffic_excludes_weights": true,
+  "coverage": "Exhaustive configured single-PE resident-weight family, projected to logical 8/8/4 before pruning",
+  "captured_rows": 264,
+  "distinct_triples": 11,
+  "source": {
+    "phi_144_gemm/candidates.0.csv": "b247c239512fa6788d614217395c6b5d0d84ba60e9163810ee452bc5628a7781"
+  },
+  "coordinates": [
+    "capacity_half_bytes",
+    "input_half_bytes",
+    "output_half_bytes"
+  ],
+  "frontier": [
+    [
+      209770496,
+      4194304,
+      52428800
+    ]
+  ]
+}

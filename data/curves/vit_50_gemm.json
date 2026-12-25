@@ -1,0 +1,38 @@
+{
+  "workload": "vit_50_gemm",
+  "workload_class": "gemm",
+  "instance": {
+    "P": 197,
+    "C": 768,
+    "M": 768,
+    "G": 1
+  },
+  "resident_weight_bytes": 589824,
+  "buffer_order": "PCMG",
+  "source_config_sha256": "4bbd4f863ea7cd7f20ca6eba3f04471137af715abc6609c9207fe1f66d42db37",
+  "precision_bits": {
+    "Weights": 8,
+    "Inputs": 8,
+    "Outputs": 4
+  },
+  "capacity_includes_weights": true,
+  "traffic_excludes_weights": true,
+  "coverage": "Exhaustive configured single-PE resident-weight family, projected to logical 8/8/4 before pruning",
+  "captured_rows": 48,
+  "distinct_triples": 2,
+  "source": {
+    "vit_50_gemm/candidates.0.csv": "5c4e69dc30cecac1c46ba6b52490a718e45ebd7b1b15e31748413e65157db212"
+  },
+  "coordinates": [
+    "capacity_half_bytes",
+    "input_half_bytes",
+    "output_half_bytes"
+  ],
+  "frontier": [
+    [
+      1181952,
+      302592,
+      151296
+    ]
+  ]
+}

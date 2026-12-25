@@ -1,0 +1,31 @@
+{
+  "workload": "phi_decode_query_key",
+  "workload_class": "attention_bmm",
+  "instance": {
+    "P": 1,
+    "C": 64,
+    "M": 1024,
+    "G": 32
+  },
+  "resident_weight_bytes": 2097152,
+  "precision_bits": {
+    "Weights": 8,
+    "Inputs": 8,
+    "Outputs": 4
+  },
+  "capacity_includes_weights": true,
+  "traffic_excludes_weights": true,
+  "coverage": "Closed form for one output position",
+  "coordinates": [
+    "capacity_half_bytes",
+    "input_half_bytes",
+    "output_half_bytes"
+  ],
+  "frontier": [
+    [
+      4231168,
+      4096,
+      32768
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "workload": "mobilenetv3_52_depthwise",
+  "workload_class": "depthwise_conv2d",
+  "instance": {
+    "R": 5,
+    "S": 5,
+    "P": 7,
+    "Q": 7,
+    "C": 1,
+    "M": 1,
+    "N": 1,
+    "G": 960,
+    "Wstride": 1,
+    "Hstride": 1,
+    "Wdilation": 1,
+    "Hdilation": 1
+  },
+  "resident_weight_bytes": 24000,
+  "buffer_order": "RSPQCMNG",
+  "source_config_sha256": "ae0762d9692de5c8f061d33c5df71d57b645d86842598227373d47479e861bc3",
+  "precision_bits": {
+    "Weights": 8,
+    "Inputs": 8,
+    "Outputs": 4
+  },
+  "capacity_includes_weights": true,
+  "traffic_excludes_weights": true,
+  "coverage": "Exhaustive configured single-PE resident-weight family, projected to logical 8/8/4 before pruning",
+  "captured_rows": 8,
+  "distinct_triples": 3,
+  "source": {
+    "mobilenetv3_52_depthwise__outer_RSPQCMNG/candidates.0.csv": "5acfc58affe7ab106ebfaae1debf9c6c8c74ba14efe799bdb8a1c137e891e31c",
+    "mobilenetv3_52_depthwise__outer_RSQPCMNG/candidates.0.csv": "e4341265bfd70fd4b55eb829cbcb4b910eda35db0c0684018bbf7daa6d2c3d9b"
+  },
+  "coordinates": [
+    "capacity_half_bytes",
+    "input_half_bytes",
+    "output_half_bytes"
+  ],
+  "frontier": [
+    [
+      96960,
+      739200,
+      47040
+    ],
+    [
+      160320,
+      232320,
+      47040
+    ]
+  ]
+}

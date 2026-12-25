@@ -1,0 +1,106 @@
+{
+  "workload": "dpt225_conv2d",
+  "precision_bits": {
+    "Weights": 8,
+    "Inputs": 8,
+    "Outputs": 4
+  },
+  "capacity_includes_weights": true,
+  "traffic_excludes_weights": true,
+  "resident_weight_bytes": 36864,
+  "source": {
+    "archive": "ccab_dpt225_exhaustive_20261112.tar.gz",
+    "member": "ccab_dpt225_exhaustive_20261112/candidates.0.csv",
+    "csv_sha256": "5190014098d6d9001e692bd2ba0b7fa2da4c4c36c2c27552c7b754bdeb2ec72b"
+  },
+  "coverage": "Exhaustive 8/8/8 single-PE resident-weight capture, fixed RSPQCKN Buffer order, projected to logical 8/8/4 before pruning",
+  "captured_rows": 1290240,
+  "distinct_triples": 241,
+  "coordinates": [
+    "capacity_half_bytes",
+    "input_half_bytes",
+    "output_half_bytes"
+  ],
+  "frontier": [
+    [
+      76064,
+      113836032,
+      4718592
+    ],
+    [
+      76864,
+      75890688,
+      4718592
+    ],
+    [
+      77664,
+      63242240,
+      4718592
+    ],
+    [
+      78464,
+      56918016,
+      4718592
+    ],
+    [
+      80064,
+      50593792,
+      4718592
+    ],
+    [
+      81664,
+      47431680,
+      4718592
+    ],
+    [
+      84864,
+      44269568,
+      4718592
+    ],
+    [
+      88064,
+      42688512,
+      4718592
+    ],
+    [
+      94464,
+      41107456,
+      4718592
+    ],
+    [
+      100864,
+      40316928,
+      4718592
+    ],
+    [
+      113664,
+      39526400,
+      4718592
+    ],
+    [
+      126464,
+      39131136,
+      4718592
+    ],
+    [
+      152064,
+      38735872,
+      4718592
+    ],
+    [
+      177664,
+      38538240,
+      4718592
+    ],
+    [
+      228864,
+      38340608,
+      4718592
+    ],
+    [
+      382464,
+      38142976,
+      4718592
+    ]
+  ]
+}

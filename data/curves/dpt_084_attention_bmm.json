@@ -1,0 +1,38 @@
+{
+  "workload": "dpt_084_attention_bmm",
+  "workload_class": "attention_bmm",
+  "instance": {
+    "P": 16,
+    "C": 577,
+    "M": 64,
+    "G": 1
+  },
+  "resident_weight_bytes": 36928,
+  "buffer_order": "PCMG",
+  "source_config_sha256": "ec64d22a92e8accec799ce43e3746103b09c5436f162279f82e53797aa780085",
+  "precision_bits": {
+    "Weights": 8,
+    "Inputs": 8,
+    "Outputs": 4
+  },
+  "capacity_includes_weights": true,
+  "traffic_excludes_weights": true,
+  "coverage": "Exhaustive configured single-PE resident-weight family, projected to logical 8/8/4 before pruning",
+  "captured_rows": 120,
+  "distinct_triples": 5,
+  "source": {
+    "dpt_084_attention_bmm/candidates.0.csv": "437cb3950fc0a5a7636ca3c28b644c84ed591d8e63729519e8ec60ebd5d0a91e"
+  },
+  "coordinates": [
+    "capacity_half_bytes",
+    "input_half_bytes",
+    "output_half_bytes"
+  ],
+  "frontier": [
+    [
+      75074,
+      18464,
+      1024
+    ]
+  ]
+}

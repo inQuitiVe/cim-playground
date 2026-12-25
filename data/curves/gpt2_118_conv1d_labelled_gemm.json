@@ -1,0 +1,38 @@
+{
+  "workload": "gpt2_118_conv1d_labelled_gemm",
+  "workload_class": "gemm_projection",
+  "instance": {
+    "P": 256,
+    "C": 1024,
+    "M": 4096,
+    "G": 1
+  },
+  "resident_weight_bytes": 4194304,
+  "buffer_order": "PCMG",
+  "source_config_sha256": "c82a324e6fc5f217de689a1fceacc47f9710d1ed9fe47a1fbe7746a4d99b9c3a",
+  "precision_bits": {
+    "Weights": 8,
+    "Inputs": 8,
+    "Outputs": 4
+  },
+  "capacity_includes_weights": true,
+  "traffic_excludes_weights": true,
+  "coverage": "Exhaustive configured single-PE resident-weight family, projected to logical 8/8/4 before pruning",
+  "captured_rows": 216,
+  "distinct_triples": 9,
+  "source": {
+    "gpt2_118_conv1d_labelled_gemm/candidates.0.csv": "e1a65aec229a1ff62f19e685c398e407364bb02032da28dd0f205a67105efd44"
+  },
+  "coordinates": [
+    "capacity_half_bytes",
+    "input_half_bytes",
+    "output_half_bytes"
+  ],
+  "frontier": [
+    [
+      8394752,
+      524288,
+      1048576
+    ]
+  ]
+}

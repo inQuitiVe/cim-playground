@@ -1,0 +1,38 @@
+{
+  "workload": "vgg16_13_fc6",
+  "workload_class": "fc",
+  "instance": {
+    "P": 1,
+    "C": 25088,
+    "M": 4096,
+    "G": 1
+  },
+  "resident_weight_bytes": 102760448,
+  "buffer_order": "PCMG",
+  "source_config_sha256": "f47a574737f41b7abb68eef895e4657340deeebec494dbb8b67885cdb230b0ad",
+  "precision_bits": {
+    "Weights": 8,
+    "Inputs": 8,
+    "Outputs": 4
+  },
+  "capacity_includes_weights": true,
+  "traffic_excludes_weights": true,
+  "coverage": "Exhaustive configured single-PE resident-weight family, projected to logical 8/8/4 before pruning",
+  "captured_rows": 24,
+  "distinct_triples": 1,
+  "source": {
+    "vgg16_13_fc6/candidates.0.csv": "013594368d8c1a9c97361f15b88e7ce03973d5c58de5c8f605d385fee799a469"
+  },
+  "coordinates": [
+    "capacity_half_bytes",
+    "input_half_bytes",
+    "output_half_bytes"
+  ],
+  "frontier": [
+    [
+      205575168,
+      50176,
+      4096
+    ]
+  ]
+}
