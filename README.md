@@ -1,5 +1,9 @@
 # CIM Playground
 
+[![A session in the playground, from the first design to the best one](docs/demo.webp)](https://inquitive.github.io/cim-playground/)
+
+*The latency falls from 11.0 to 1.75 ms: more link channels, a second copy of the weights, then the best design from the search (shown 6× faster).*
+
 **Open it: https://inquitive.github.io/cim-playground/** (made for a desktop browser)
 
 Finding the bottleneck of a compute-in-memory accelerator normally takes a search over many ways to map the workload. Our evaluator replaces that search with lower bounds on latency and energy, and runs in the browser. Assemble an architecture, and see at once which part limits it.
